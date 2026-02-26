@@ -1,1 +1,2 @@
 ¡Hola, mundo!
+Mi primer archivo para estudiar git y github
