@@ -3,3 +3,5 @@ Mi primer archivo para estudiar git y github
 Segunda prueba para crear un commit
 Otro commit para realizar en este curso, estudiante
 Estoy aprendiendo Git
+¡Hola, javascript!
+
